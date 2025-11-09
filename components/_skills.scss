@@ -1,0 +1,27 @@
+.skills__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 5rem;
+  column-gap: 3rem;
+}
+.skills__items {
+  background: var(--color-icon-bg);
+  padding: 2rem 1rem;
+  text-align: center;
+  border-radius: 1rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.skills__title {
+  font-size: var(--font-size-38);
+  font-weight: var(--font-weight-semi-bold);
+}
+.skill-icon {
+  font-size: 5.6rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+.skills__items:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
